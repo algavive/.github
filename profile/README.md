@@ -1,12 +1,11 @@
-## Hi there 👋
+# Algavive
 
-<!--
+**Algavive** - это MIT open source социальная сеть, вдохновленная алгоритмикой. С попыткой восоздать тот пользовательский опыт, который был в алгоритмике,
+в бесплатном хостинге cloudflare pages+workers. Здесь остались старые добрые Зал Славы, Центр Развлечений, Поиск, Проекты. Но с небольшими изменениями
+экономии, например придется загружать самому файлы напрямую и давая ссылку, не надеясь на обычную загрузку. Также используется значки(наподобии селебри
+ти) и титулы(подписи над пользователями). Написан фронтенд код на React + TSX.
 
-**Here are some ideas to get you started:**
+<img width="1920" height="941" alt="image" src="https://github.com/user-attachments/assets/432330b8-4151-457a-98b2-aaf1f8f8cb60" />
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+Конечно признаюсь, что на половину использовал нейросеть, наполовину сам писал, чтобы понять процесс, 
+так что архитектура может быть плывучая. Ну я хотел попробовать пописать свой первый веб проект
